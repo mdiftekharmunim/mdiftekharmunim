@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 346" role="img" aria-label="A chrome media player from the year 2000. Its screen reads Md. Iftekhar Munim, Web Developer.">
+  <defs>
+    <linearGradient id="chrome" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/><stop offset=".22" stop-color="#cfd9e1"/><stop offset=".48" stop-color="#8b9cab"/>
+      <stop offset=".52" stop-color="#eef4f8"/><stop offset=".8" stop-color="#b4c2ce"/><stop offset="1" stop-color="#6f8292"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1"><stop offset="0" stop-color="#5d7080"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <linearGradient id="screen" x2="0" y2="1"><stop offset="0" stop-color="#0b5c93"/><stop offset=".55" stop-color="#129bd8"/><stop offset="1" stop-color="#7fe6ff"/></linearGradient>
+    <linearGradient id="gel" x2="0" y2="1"><stop offset="0" stop-color="#d94f00"/><stop offset="1" stop-color="#ffb14a"/></linearGradient>
+    <linearGradient id="shine" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="13"/></filter>
+    <clipPath id="disc"><circle r="118"/></clipPath>
+    <clipPath id="glass"><rect x="52" y="58" width="500" height="172" rx="26"/></clipPath>
+    <path id="ray" d="M0 0L-52-150H52Z"/>
+    <g id="key"><ellipse rx="34" ry="19" fill="url(#rim)"/><ellipse rx="30" ry="15" fill="url(#gel)"/><ellipse cy="-6" rx="23" ry="7" fill="url(#shine)"/></g>
+  </defs>
+  <style>
+    text{font-family:Verdana,Tahoma,"DejaVu Sans",sans-serif}
+    .spin{animation:spin 9s linear infinite}
+    .run{animation:run 22s linear infinite}
+    .eq rect{transform-box:fill-box;transform-origin:bottom;animation:eq 1s ease-in-out infinite alternate}
+    .eq rect:nth-child(2n){animation-duration:.7s}.eq rect:nth-child(3n){animation-duration:1.3s}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes run{to{transform:translateX(-760px)}}
+    @keyframes eq{from{transform:scaleY(.2)}}
+    @media (prefers-reduced-motion:reduce){.spin,.run,.eq rect{animation:none}}
+  </style>
+
+  <path d="M70 14H530C580 14 595 46 640 29A160 160 0 1 1 640 321C600 336 580 306 530 306H70A60 60 0 0 1 10 246V74A60 60 0 0 1 70 14Z" fill="url(#chrome)" stroke="#5d7080" stroke-width="2"/>
+  <path d="M72 21H530" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+
+  <rect x="44" y="50" width="516" height="188" rx="33" fill="url(#rim)"/>
+  <g clip-path="url(#glass)">
+    <rect x="52" y="58" width="500" height="172" fill="url(#screen)"/>
+    <text x="78" y="122" font-size="44" font-weight="700" fill="#fff" textLength="300" lengthAdjust="spacingAndGlyphs">Md. Iftekhar</text>
+    <text x="78" y="172" font-size="44" font-weight="700" fill="#fff" textLength="176" lengthAdjust="spacingAndGlyphs">Munim</text>
+    <g class="eq" fill="#eaffff"><rect x="420" y="112" width="12" height="60"/><rect x="437" y="92" width="12" height="80"/><rect x="454" y="122" width="12" height="50"/><rect x="471" y="98" width="12" height="74"/><rect x="488" y="116" width="12" height="56"/><rect x="505" y="104" width="12" height="68"/></g>
+    <rect x="52" y="190" width="500" height="40" fill="#06304f"/>
+    <g class="run" font-size="17" fill="#9df1ff">
+      <text x="78" y="216" textLength="720">Web developer in Dhaka. Studying CSE at IUB. Fascinated by computers.</text>
+      <text x="838" y="216" textLength="720">Web developer in Dhaka. Studying CSE at IUB. Fascinated by computers.</text>
+    </g>
+    <path d="M52 58H552V96C400 128 200 84 52 118Z" fill="url(#shine)" opacity=".5"/>
+  </g>
+
+  <g transform="translate(92 272)"><use href="#key"/><path d="M8-7L-3 0 8 7ZM-7-7V7" fill="#fff" stroke="#fff" stroke-width="3"/></g>
+  <g transform="translate(172 272)"><use href="#key"/><path d="M-6-8L9 0-6 8Z" fill="#fff"/></g>
+  <g transform="translate(252 272)"><use href="#key"/><path d="M-5-7V7M5-7V7" stroke="#fff" stroke-width="5"/></g>
+  <g transform="translate(332 272)"><use href="#key"/><path d="M-8-7L3 0-8 7ZM7-7V7" fill="#fff" stroke="#fff" stroke-width="3"/></g>
+  <path d="M400 264H540M400 272H540M400 280H540" stroke="#5d7080" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 10"/>
+
+  <g transform="translate(706 175)">
+    <circle r="130" fill="url(#rim)"/><circle r="122" fill="#22323e"/>
+    <g class="spin"><g clip-path="url(#disc)">
+      <circle r="118" fill="#d6dfe6"/>
+      <g filter="url(#soft)">
+        <use href="#ray" fill="#7df0ff"/><use href="#ray" fill="#b9a2ff" transform="rotate(38)"/><use href="#ray" fill="#ff9ed2" transform="rotate(72)"/>
+        <use href="#ray" fill="#ffe38a" transform="rotate(106)"/><use href="#ray" fill="#fff" transform="rotate(142)"/><use href="#ray" fill="#8dffc4" transform="rotate(184)"/>
+        <use href="#ray" fill="#74c8ff" transform="rotate(220)"/><use href="#ray" fill="#d9a8ff" transform="rotate(256)"/><use href="#ray" fill="#fff" transform="rotate(300)"/>
+      </g>
+      <g fill="none" stroke="#fff" stroke-opacity=".35"><circle r="102"/><circle r="86"/><circle r="70"/><circle r="54"/></g>
+    </g></g>
+    <circle r="38" fill="#eef4f8" fill-opacity=".8" stroke="#8b9cab"/><circle r="15" fill="#22323e" stroke="#fff" stroke-width="4"/>
+    <path d="M-104-40A112 112 0 0 1 40-104C0-84-70-60-104-40Z" fill="#fff" opacity=".45"/>
+  </g>
+</svg>
