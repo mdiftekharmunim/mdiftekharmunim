@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 136" role="img" aria-label="HTML, CSS, JavaScript, TypeScript, React, Node.js, PostgreSQL, Git, GitHub, VS Code">
+  <defs>
+    <linearGradient id="g" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".48" stop-color="#fff" stop-opacity=".2"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".25"/></linearGradient>
+    <g id="b"><path d="M0 0H160L156 4H4V52L0 56Z" fill="#fff"/><path d="M160 0V56H0L4 52H156V4Z" fill="#51626f"/><rect x="4" y="4" width="152" height="48" fill="url(#g)"/></g>
+  </defs>
+  <style>text{font:700 18px Verdana,Tahoma,"DejaVu Sans",sans-serif;text-anchor:middle;fill:#fff}.d{fill:#06304f}</style>
+  <g><rect width="160" height="56" fill="#d63d10"/><use href="#b"/><text x="80" y="35">HTML</text></g>
+  <g transform="translate(180)"><rect width="160" height="56" fill="#1264b8"/><use href="#b"/><text x="80" y="35">CSS</text></g>
+  <g transform="translate(360)"><rect width="160" height="56" fill="#ffd21f"/><use href="#b"/><text class="d" x="80" y="35">JavaScript</text></g>
+  <g transform="translate(540)"><rect width="160" height="56" fill="#2a66ad"/><use href="#b"/><text x="80" y="35">TypeScript</text></g>
+  <g transform="translate(720)"><rect width="160" height="56" fill="#5fdcff"/><use href="#b"/><text class="d" x="80" y="35">React</text></g>
+  <g transform="translate(0 80)"><rect width="160" height="56" fill="#2f7a35"/><use href="#b"/><text x="80" y="35">Node.js</text></g>
+  <g transform="translate(180 80)"><rect width="160" height="56" fill="#2c5a86"/><use href="#b"/><text x="80" y="35">PostgreSQL</text></g>
+  <g transform="translate(360 80)"><rect width="160" height="56" fill="#d9401f"/><use href="#b"/><text x="80" y="35">Git</text></g>
+  <g transform="translate(540 80)"><rect width="160" height="56" fill="#3b3f52"/><use href="#b"/><text x="80" y="35">GitHub</text></g>
+  <g transform="translate(720 80)"><rect width="160" height="56" fill="#0a74b8"/><use href="#b"/><text x="80" y="35">VS Code</text></g>
+</svg>
